@@ -1,16 +1,11 @@
-================================================================
 CUSTOMER SEGMENTATION DASHBOARD
-================================================================
 
 Project: Analisis Segmentasi Pelanggan & Prediksi Churn
 Industry: Telecommunications (Telco)
 Creator: Shafadel Lestariyan Liany
 Date: November 2026
 
-================================================================
 DESKRIPSI PROJECT
-================================================================
-
 Dashboard ini merupakan aplikasi Streamlit untuk analisis 
 segmentasi pelanggan menggunakan dataset Telco Customer Churn.
 Dashboard menampilkan:
@@ -40,12 +35,9 @@ Dashboard menampilkan:
    - Model performance gauge
    - Key insights
 
-================================================================
+
 COLOR PALETTE
-================================================================
-
 Dashboard menggunakan color palette autumn/warm tones:
-
 • Camel Coat  : #C6B39A (Light beige - accent)
 • Boho        : #7B694E (Warm brown - secondary)
 • Rubine      : #8D3A3C (Deep red - highlight)
@@ -58,10 +50,7 @@ Color palette ini dipilih untuk memberikan kesan:
 ✓ Mudah dibaca (kontras baik)
 ✓ Cocok untuk presentasi bisnis
 
-================================================================
 CARA MENJALANKAN
-================================================================
-
 1. Install dependencies:
    pip install -r requirements.txt
 
@@ -71,10 +60,8 @@ CARA MENJALANKAN
 3. Buka browser di:
    http://localhost:8501
 
-================================================================
-TEKNOLOGI YANG DIGUNAKAN
-================================================================
 
+TEKNOLOGI YANG DIGUNAKAN
 • Python 3.13
 • Streamlit 1.38.0
 • Pandas 2.2.2
@@ -84,10 +71,8 @@ TEKNOLOGI YANG DIGUNAKAN
 • Scikit-learn 1.5.1
 • Plotly 5.22.0
 
-================================================================
-METODE ANALISIS
-================================================================
 
+METODE ANALISIS
 1. K-Means Clustering (K=4)
    - Feature engineering: 9 fitur
    - StandardScaler untuk normalisasi
@@ -106,22 +91,16 @@ METODE ANALISIS
    - Baru Bernilai Tinggi: Monthly >= median
    - Baru Basic: Lainnya
 
-================================================================
-OUTPUT FILES
-================================================================
 
+OUTPUT FILES
 • telco_segmented.csv    - Data dengan segment & churn proba
 • segment_profile.csv    - Profil detail setiap segment
 • feature_importance.csv - Importance score fitur
 • model_metrics.csv      - Metrics model prediksi
 • k_eval.csv            - Evaluasi jumlah cluster
 
-================================================================
-KONTAK
-================================================================
 
+KONTAK
 Creator: Shafadel Lestariyan Liany
 Project: Customer Segmentation Dashboard
 Version: 1.0
-
-================================================================
