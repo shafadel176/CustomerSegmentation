@@ -10,7 +10,7 @@ import os
 from sklearn.preprocessing import StandardScaler
 from sklearn.cluster import KMeans
 from sklearn.decomposition import PCA
-from sklearn.metrics import silhouette_score, classification_report, roc_auc_score, confusion_matrix
+from sklearn.metrics import silhouette_score, roc_auc_score, confusion_matrix, accuracy_score, precision_score, recall_score, f1_score
 from sklearn.model_selection import train_test_split, StratifiedKFold, cross_val_predict
 from sklearn.ensemble import RandomForestClassifier
 import warnings
