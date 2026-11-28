@@ -1,0 +1,10 @@
+metric,value
+accuracy,0.7745
+precision,0.5582
+recall,0.7207
+f1,0.6291
+auc,0.8439
+tn,4108.0
+fp,1066.0
+fn,522.0
+tp,1347.0
